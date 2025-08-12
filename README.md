@@ -1,3 +1,4 @@
+```python
 # Array-Implementation-of-Stack.
 To Write a python program to implement the operations of stack using array.
 class BookStack:
